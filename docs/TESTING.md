@@ -1,0 +1,11 @@
+# Acceptance checklist
+- [ ] GET `/health` returns `ok: true`.
+- [ ] Sign up and sign in.
+- [ ] Search cuisine and open restaurant menu.
+- [ ] Add a vegetarian item to cart.
+- [ ] Save an allergen in the profile; verify matching dish is blocked.
+- [ ] Preview order; check total and confirmation token.
+- [ ] Place order; cart becomes empty and order ID is returned.
+- [ ] Reuse confirmation token; API rejects it.
+- [ ] Try reading another user's order; API returns 404.
+- [ ] Connect an MCP client to `/mcp` and inspect tools.
